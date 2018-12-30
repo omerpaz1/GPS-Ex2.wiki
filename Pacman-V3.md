@@ -1,4 +1,4 @@
- - **                                                  Pac-Man V3                                **![         ](https://lh3.googleusercontent.com/kYPQLw0su3vu8djYBxcGK35osAoKwkbUSgKO5UE8_4gaPtJCJx86zVWM7eTARExywygtmlrqQU8 " Logo")
+ -                                                                                           ![         ](https://lh3.googleusercontent.com/kYPQLw0su3vu8djYBxcGK35osAoKwkbUSgKO5UE8_4gaPtJCJx86zVWM7eTARExywygtmlrqQU8 " Logo")
 
  This game is a game for educational purposes as part of the object-oriented topic.
 
