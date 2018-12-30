@@ -1,4 +1,4 @@
-# My menu
+# Index 
 * [Home][home]
 * [Download Game ][Download]
 * [User manual][General _Explanation]
