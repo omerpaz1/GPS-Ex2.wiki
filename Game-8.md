@@ -32,3 +32,9 @@ _**So we will look for our Csv file which contains our Game**_
 **_A small visual on the score (to know that the final score is the last line)_**
 
 ![](https://lh3.googleusercontent.com/wUa-1jcuPEanJen-kqLSllTKVvr6s2KmxbXNFj9S2dVCZNb2pqzYNplkvNm_0FEYtS7y1Ezg4kY "6")
+
+
+
+My trick was to start first with a strategic point which is the center right, then eat the pac-man and the fruits, 
+then head to the center left and eat the fruits ,to continue thus upward right and eat fruit then pacman
+who if noticed there are some fruits not accessible by the Player for that I leave my pac man to eat it then I eat it.
