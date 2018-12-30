@@ -13,4 +13,4 @@ The laws are:
 
 - The default values of Pacman and Fruit speed is 1
 
-The objective of the game is as you have probably understood and to have the highest score.
+The objective of the game is as you have probably understood and finish with the highest score.
