@@ -1,3 +1,10 @@
+
+Here are the pawns and their explanations:
+
+![](https://lh3.googleusercontent.com/HxUT3Jhj8zCdPtbDsqemKfB_XFxrbUH7TviU9i8BzhJRnjhn6S6cTRoRtsLUd-k_DUsHeeFVMYo "Game-player")
+
+
+
 The game has laws of its own, so it's important to read the information below to understand better then the score.
 The laws are:
 
