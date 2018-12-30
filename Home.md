@@ -13,11 +13,11 @@ Pac-Man is a video game created by Tōru Iwatani, released in Japan on May 22, 1
 Our version, it works differently from the official version, it also contains a Player and box(s).
 
 * The Box, is a kind of limit (black box) or the Player can not passed
-* The Player's rule is to eat the Fruits and the Pac-Man is not to hit or pass a box, meanwhile the bad guys is trying to eat and the PAC man and the Player.
+* The Player's rule is to eat the Fruits and the Pac-Man is not to hit or pass a box, meanwhile the Ghosts is trying to eat and the PAC man and the Player.
 
 Unlike the known game, Pac-man moves alone according to a predefined algorithm and the user to move the Player (there is also an automatic mode of Player)
 
-The objective is like this: our game works according to a received GPS map and a csv file with the game data (Player, Pac-Man, fruit, box).
+The objective is like this: our game works according to a received GPS map and a csv file with the game data (Player, Pac-Man, fruit,,Ghosts , box).
 
 The received data is then converted into readable data for our program, and its then displayed on the screen.
 
